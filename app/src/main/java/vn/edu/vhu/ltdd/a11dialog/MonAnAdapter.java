@@ -14,7 +14,7 @@ import java.util.List;
 
 public class MonAnAdapter extends BaseAdapter {
 
-    private static final String TAG = "A9_231A010603";
+    private static final String TAG = "A11_231A010603";
 
     private static class ViewHolder {
         ImageView imgAnh;

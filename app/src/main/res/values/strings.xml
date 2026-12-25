@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">A11_2201234567</string>
+    <string name="app_name">A11_231A010603</string>
     <string name="title">Lab A11 – Thực đơn có Menu &amp; Dialog</string>
     <string name="huong_dan">Chạm để xem chi tiết · Giữ lâu để Sửa/Xóa · Menu ⋮ để sắp xếp</string>
     <string name="desc_anh">Ảnh món ăn</string>
@@ -32,6 +32,10 @@
     <string name="da_xoa_het">Đã xóa toàn bộ thực đơn</string>
     <string name="da_sap_xep_ten">Đã sắp xếp theo tên</string>
     <string name="da_sap_xep_gia">Đã sắp xếp theo giá tăng dần</string>
+
+    <string name="tim_kiem">Tìm kiếm</string>
+    <string name="loc_gia">Lọc theo mức giá</string>
+    <string name="ap_dung">Áp dụng</string>
 
     <string name="err_ten">Chưa nhập tên món</string>
     <string name="err_gia">Giá phải là số</string>
